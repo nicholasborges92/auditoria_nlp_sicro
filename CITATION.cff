@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "Auditing SICRO Earthwork Records Against ABNT NBR 15965"
+type: software
+authors:
+  - family-names: "de Souza Borges"
+    given-names: "Nicholas"
+repository-code: "https://github.com/nicholasborges92/auditoria_nlp_sicro"
+abstract: "Research code and analytical data for auditing the correspondence between Brazilian SICRO road-earthwork cost records and the ABNT NBR 15965 classification structure, including a TF-IDF and LinearSVC text-classification baseline."
+keywords:
+  - construction informatics
+  - BIM
+  - NLP
+  - machine learning
+  - cost estimation
+  - SICRO
+  - ABNT NBR 15965
